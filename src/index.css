@@ -8,3 +8,54 @@
   --poker-text: #f8fafc;
   --poker-accent: #22c55e;
 }
+
+@layer components {
+  .card {
+    @apply w-12 h-16 bg-white rounded-lg shadow-md flex items-center justify-center;
+    @apply border border-slate-200;
+  }
+
+  .card-hidden {
+    @apply bg-slate-700 border-slate-600 text-poker-text;
+  }
+
+  .hand-area {
+    @apply text-center py-3;
+  }
+
+  .divider {
+    @apply border-t border-slate-700 my-3;
+  }
+
+  .btn {
+    @apply px-4 py-3 rounded-lg font-semibold transition-all duration-200;
+    @apply active:scale-95;
+  }
+
+  .btn-primary {
+    @apply bg-poker-accent text-white;
+    @apply hover:bg-green-600;
+  }
+
+  .btn-secondary {
+    @apply bg-slate-700 text-poker-text;
+    @apply hover:bg-slate-600;
+  }
+
+  .btn-danger {
+    @apply bg-red-600 text-white;
+    @apply hover:bg-red-700;
+  }
+
+  .poker-game {
+    @apply max-w-md mx-auto py-4;
+  }
+
+  .actions {
+    @apply px-2;
+  }
+
+  .result-display {
+    @apply animate-pulse;
+  }
+}

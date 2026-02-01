@@ -1,11 +1,11 @@
-import './index.css'
+import './index.css';
+import { initCoins } from './coins/manager.js';
+import { initUI } from './ui/actions.js';
 
-// 7-Card Poker Game - Entry Point
-console.log('Poker game initialized');
+// Initialize coins (handles first visit, refill, popup penalty)
+initCoins();
 
-document.getElementById('app').innerHTML = `
-  <div class="text-center py-8">
-    <h1 class="text-2xl font-bold text-poker-accent">7-Card Poker</h1>
-    <p class="mt-2 text-poker-text/70">Loading...</p>
-  </div>
-`;
+// Initialize the game UI
+initUI();
+
+console.log('7-Card Poker initialized');
