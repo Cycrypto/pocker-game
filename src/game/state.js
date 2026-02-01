@@ -158,7 +158,7 @@ function playerAction(action) {
       }
       
       const playerCoins = getCoins();
-      const toCall = state.currentBet - state.playerBet;
+      const toCall = Math.max(0, state.currentBet - state.playerBet);
       const raiseTotal = toCall + RAISE_AMOUNT;
       const actualRaise = Math.min(raiseTotal, playerCoins);
       
