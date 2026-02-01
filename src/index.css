@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --poker-bg: #0f172a;
+  --poker-card: #ffffff;
+  --poker-text: #f8fafc;
+  --poker-accent: #22c55e;
+}
